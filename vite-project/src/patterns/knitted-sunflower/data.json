@@ -1,0 +1,108 @@
+{
+  "id": "knitted-sunflower",
+  "title": "Knitted Sunflower",
+  "description": "Add some year-round sunshine! A cheerful knitted sunflower made from two main head pieces, a rolled stem, and four leaf pieces that pair up into two leaves. Choose your design — a full sunflower plant, a flower head on its own, or turn it into a brooch, decorative hairband, greetings card topper, or a framed picture on hessian. A quick and easy little bit of knitting, suitable for beginners.",
+  "designer": "Ali Corah",
+  "category": "Flowers & Decor",
+  "difficulty": "Beginner",
+  "yarnWeight": "DK",
+  "yarnRequirements": "Small amounts of DK yarn in Yellow & Dark Brown (sunflower head) and Green (stem and leaves).",
+  "needleSize": "4 mm",
+  "finishedMeasurements": {
+    "sunflowerHead": "9 cm width × 9 cm height",
+    "completedPlant": "17 cm width × 18 cm height"
+  },
+  "gauge": "Tension is forgiving for this project — any standard DK tension on 4 mm needles works well.",
+  "estimatedTime": "2 hrs 55 mins per sunflower (incl. stem and two leaves)",
+  "tags": ["sunflower", "flower", "beginner", "quick", "brooch", "decoration", "gift", "summer"],
+  "priceAmount": 2.50,
+  "downloadLink": "#",
+  "featuredImage": "/patterns/knitted-sunflower/main.png",
+  "galleryImages": [
+    "/patterns/knitted-sunflower/main.png",
+    "/patterns/knitted-sunflower/duo.png",
+    "/patterns/knitted-sunflower/plant.png"
+  ],
+  "addedAt": "2026-08-03",
+  "rating": 4.8,
+  "reviewCount": 47,
+  "popularity": 91,
+  "materials": [
+    "4 mm knitting needles (UK 8, US 6)",
+    "DK yarn – Yellow & Dark Brown (sunflower head)",
+    "DK yarn – Green (leaves and stem)",
+    "Yarn sewing-up needle",
+    "Scissors",
+    "Small amount of stuffing/toy filling",
+    "Optional: pin badge, plain hairband, hessian, or box frame for finishing"
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Main Sunflower Piece",
+      "body": "Make 1 per sunflower (approx. 50 minutes). Begin with yellow: cast on 27 sts and work increases up to 45 sts, with a 'yrn' eyelet row that later forms the wavy petal edge. Decrease back down, then break off yellow and join dark brown for the sunflower centre, decreasing to 9 sts. B&t tightly."
+    },
+    {
+      "step": 2,
+      "title": "Back of Sunflower",
+      "body": "Make 1 per sunflower (approx. 30 minutes) in green. Cast on 27 sts and work in stocking stitch with a 'yrn' eyelet row, decreasing down to 9 sts. B&t tightly. Tip: if making a 2D/flat sunflower for a card or picture, you may not need this back piece at all."
+    },
+    {
+      "step": 3,
+      "title": "Stem",
+      "body": "Make 1 per sunflower (approx. 20 minutes) in green. Cast on 30 sts, work 7 rows of stocking stitch, and cast off. For a longer stem, simply cast on more stitches and follow the pattern in the same way."
+    },
+    {
+      "step": 4,
+      "title": "Leaves",
+      "body": "Knit 4 leaf pieces — two pieces make one completed leaf. Medium leaf (15 mins each): cast on 6 sts, increase to 12 sts, then decrease to a point. Large leaf (20 mins each): cast on 10 sts, increase to 16 sts, then decrease to a point, finishing with Sl2tog, K1, p2sso."
+    },
+    {
+      "step": 5,
+      "title": "Piece it Together",
+      "body": "Sewing up takes about 40 minutes per sunflower. Oversew the main piece and back piece from the centre outwards, folding the cast-on edge at the 'yrn' row to create the wavy petal edge. Pin the back piece centrally onto the sunflower head and sew in place. Roll the stem like a Swiss roll and sew down its length, then attach the head to the top of the stem and the two completed leaves near the base."
+    },
+    {
+      "step": 6,
+      "title": "Make it Different",
+      "body": "Choose your design! Make just a flower head, add extra leaves or stems, sew onto a pin badge or hairband for an accessory, or arrange several sunflowers on hessian in a box frame for a display picture. Use smaller needles with an appropriate yarn weight for a daintier flower."
+    }
+  ],
+  "reviews": [
+    {
+      "id": 1,
+      "author": "GardenGate_Lil",
+      "rating": 5,
+      "date": "2026-06-14",
+      "body": "Made three of these for a box frame picture and they look stunning on the hessian. The wavy petal edge is such a clever trick — looked really professional first try!"
+    },
+    {
+      "id": 2,
+      "author": "knitwit_hannah",
+      "rating": 5,
+      "date": "2026-06-29",
+      "body": "So quick! Did the whole plant in two evenings. Made one into a brooch for my mum and she wears it constantly ☀️"
+    },
+    {
+      "id": 3,
+      "author": "PurlyQueen",
+      "rating": 4,
+      "date": "2026-07-08",
+      "body": "Lovely little pattern. The Swiss-roll stem method was new to me and worked a treat. Only wish I'd read the tip about skipping the back piece before making my flat version!"
+    },
+    {
+      "id": 4,
+      "author": "mike_makes",
+      "rating": 5,
+      "date": "2026-07-19",
+      "body": "First flower I've ever knitted and it came out great. Instructions are really clear and only use basic stitches. My daughter has claimed it for her hairband."
+    },
+    {
+      "id": 5,
+      "author": "yarn_and_tea",
+      "rating": 4,
+      "date": "2026-07-27",
+      "body": "Really sweet result. Sewing up took me a bit longer than the 40 mins suggested but the finished sunflower is adorable. Planning a whole bunch next."
+    }
+  ]
+}
