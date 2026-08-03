@@ -17,11 +17,11 @@
   "tags": ["forget-me-not", "flower", "beginner", "quick", "brooch", "decoration", "gift", "spring"],
   "priceAmount": 2.50,
   "downloadLink": "#",
-  "featuredImage": "https://images.pexels.com/photos/8483186/pexels-photo-8483186.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+  "featuredImage": "/patterns/knitted-forget-me-not/main.png",
   "galleryImages": [
-    "https://images.pexels.com/photos/8483186/pexels-photo-8483186.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "https://images.pexels.com/photos/20887409/pexels-photo-20887409.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "https://images.pexels.com/photos/13574113/pexels-photo-13574113.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    "/patterns/knitted-forget-me-not/main.png",
+    "/patterns/knitted-forget-me-not/duo.png",
+    "/patterns/knitted-forget-me-not/plant.png"
   ],
   "addedAt": "2026-08-03",
   "rating": 4.7,
