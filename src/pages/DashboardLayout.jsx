@@ -10,11 +10,9 @@ import AboutPage            from './AboutPage';
 import SettingsPage         from './SettingsPage';
 import MyPatternsPage       from './MyPatternsPage';
 import ShopComingSoonPage   from './ShopComingSoonPage';
-import ImportPatternPage    from './ImportPatternPage';
 
 const NAV_TABS = [
   { id: 'pattern',    label: 'Pattern Dashboard' },
-  { id: 'import',     label: 'Import Pattern' },
   { id: 'mypatterns', label: 'My Patterns' },
   { id: 'favourites', label: 'Favourites' },
   { id: 'account',    label: 'My Account' },
@@ -27,7 +25,6 @@ const NAV_TABS = [
 
 const PAGE_MAP = {
   pattern:    PatternDashboardPage,
-  import:     ImportPatternPage,
   mypatterns: MyPatternsPage,
   favourites: FavouritesPage,
   account:    AccountPage,
