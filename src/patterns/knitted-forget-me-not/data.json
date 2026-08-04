@@ -1,0 +1,102 @@
+{
+  "id": "knitted-forget-me-not",
+  "title": "Knitted Forget-me-not",
+  "description": "A dainty spray of true-blue flowers! Each forget-me-not is knitted from a tiny head piece and a calyx, then gathered onto a green stem with a small leaf or two. Make a single bloom as a brooch, a short stem for a small vase, or a whole posy to gift. A quick, satisfying knit suitable for confident beginners and up.",
+  "designer": "Ali Corah",
+  "category": "Flowers & Decor",
+  "difficulty": "Beginner",
+  "yarnWeight": "DK",
+  "yarnRequirements": "Small amounts of DK yarn in Blue (flower head), Green (calyx, stem and leaves) and a scrap of Yellow for the flower centre.",
+  "needleSize": "4 mm",
+  "finishedMeasurements": {
+    "singleFlower": "3 cm width × 3 cm height",
+    "completedStem": "10 cm width × 14 cm height"
+  },
+  "gauge": "Tension is forgiving for this project — any standard DK tension on 4 mm needles works well.",
+  "estimatedTime": "1 hr 45 mins per stem (incl. flowers, calyx, leaf and stem)",
+  "tags": ["forget-me-not", "flower", "beginner", "quick", "brooch", "decoration", "gift", "spring"],
+  "priceAmount": 2.50,
+  "downloadLink": "#",
+  "featuredImage": "/patterns/knitted-forget-me-not/main.png",
+  "galleryImages": [
+    "/patterns/knitted-forget-me-not/main.png",
+    "/patterns/knitted-forget-me-not/duo.png",
+    "/patterns/knitted-forget-me-not/plant.png"
+  ],
+  "addedAt": "2026-08-03",
+  "rating": 4.7,
+  "reviewCount": 29,
+  "popularity": 85,
+  "materials": [
+    "4 mm knitting needles (UK 8, US 6)",
+    "DK yarn – Blue (flower head)",
+    "DK yarn – Green (calyx, stem and leaves)",
+    "DK yarn – Yellow scrap (flower centre)",
+    "Yarn sewing-up needle",
+    "Scissors",
+    "Small amount of stuffing/toy filling or cotton wool",
+    "Optional: pin badge back, thin craft wire for the stem, or a small vase"
+  ],
+  "instructions": [
+    {
+      "step": 1,
+      "title": "Flower Head",
+      "body": "Make 3–5 per stem (approx. 10 minutes each). With blue, cast on 12 sts and work a short piece of stocking stitch, decreasing quickly to form a small domed disc. Break off blue and darn the tail through the remaining sts, pulling tight to gather the centre. Add a few French knots or a small pom-pom of yellow yarn in the middle for the eye."
+    },
+    {
+      "step": 2,
+      "title": "Calyx (flower base)",
+      "body": "Make 1 per flower (approx. 5 minutes each) in green. Cast on 8 sts, work 2 rows, then decrease to a point. Sew the calyx to the underside of each flower head so a small green ruff peeks out beneath the blue petals."
+    },
+    {
+      "step": 3,
+      "title": "Stem",
+      "body": "Make 1 per stem (approx. 15 minutes) in green. Cast on 18 sts, work 6 rows of stocking stitch, and cast off. Roll tightly and sew the seam to form a slim tube. For a sturdier stem, wrap the knitted tube around a length of craft wire before sewing."
+    },
+    {
+      "step": 4,
+      "title": "Leaves",
+      "body": "Knit 2 leaf pieces per stem (approx. 10 minutes each). Cast on 6 sts, increase to 10 sts over the middle rows, then decrease back to a point. Oversew two pieces together with a thin layer of stuffing for a softly padded leaf."
+    },
+    {
+      "step": 5,
+      "title": "Piece it Together",
+      "body": "Sewing up takes about 25 minutes per stem. Arrange the finished flowers in a small cluster at the top of the stem and sew firmly in place. Attach one or two leaves part-way down the stem. Bend the stem gently into a natural curve, or wrap it around craft wire so it holds its shape in a vase."
+    },
+    {
+      "step": 6,
+      "title": "Make it Different",
+      "body": "Knit a single bloom and sew it to a pin back for a brooch, stitch several onto a hairband, or gather a posy of three stems for a small vase. Try pink or white yarn for blossom-style flowers, or scale down with finer yarn and smaller needles for a truly tiny bloom."
+    }
+  ],
+  "reviews": [
+    {
+      "id": 1,
+      "author": "Bluebell_May",
+      "rating": 5,
+      "date": "2026-06-18",
+      "body": "Made a little posy of three stems for my mum's birthday and she adored it. The yellow French-knot centre is such a sweet touch — they really do look like real forget-me-nots."
+    },
+    {
+      "id": 2,
+      "author": "stitch_and_stone",
+      "rating": 4,
+      "date": "2026-07-02",
+      "body": "Lovely quick pattern. The calyx ruff is a clever detail that makes the flowers sit properly. Took me a little while to get the gathering tension even on the first flower, but the rest flew by."
+    },
+    {
+      "id": 3,
+      "author": "petal_pusher",
+      "rating": 5,
+      "date": "2026-07-15",
+      "body": "Used craft wire in the stem as suggested and they stand up beautifully in a tiny bud vase on my desk. Knitted five in an evening while watching telly — very moreish."
+    },
+    {
+      "id": 4,
+      "author": "needles_and_notion",
+      "rating": 4,
+      "date": "2026-07-24",
+      "body": "Sweet little pattern and great for using up tiny scraps of blue yarn. I made a few into brooches for a craft fair and they sold out by lunchtime!"
+    }
+  ]
+}
